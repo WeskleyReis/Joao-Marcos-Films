@@ -1,0 +1,70 @@
+#inicio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inicio-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  color: var(--text-primary);
+}
+
+.inicio-slogan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.inicio-titulo {
+  font-family: Montserrat;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 94px;
+}
+
+.inicio-titulo span {
+  color: var(--bg-primary);
+  -webkit-text-stroke: 2px var(--text-primary);
+  paint-order: stroke fill;
+}
+
+.inicio-subtitulo {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-size: 36px;
+}
+
+.inicio-legenda {
+  font-family: Montserrat;
+  font-size: 20px;
+
+  max-width: 574px;
+  text-align: center;
+
+  color: var(--text-secondary);
+}
+
+.inicio-button-portifolio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+
+  padding: 16px 24px;
+  background-color: var(--bg-button);
+  border-radius: 50px;
+
+  font-family: Montserrat;
+  font-size: 16px;
+  transition: transform 250ms ease;
+
+  cursor: pointer;
+}
+
+.inicio-button-portifolio:hover {
+  transform: scale(1.1);
+}
