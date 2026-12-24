@@ -1,10 +1,11 @@
 #sobre {
   background-color: var(--bg-secondary);
+  padding: 200px 0px 48px 0px;
+
+  scroll-margin-top: -180px;
 }
 
 #sobre .container {
-  padding: 200px 80px 48px 80px;
-
   display: flex;
   flex-direction: column;
   gap: 48px;

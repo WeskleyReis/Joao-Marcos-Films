@@ -3,6 +3,7 @@
 @import "./styles/section-inicio.css";
 @import "./styles/card-servicos.css";
 @import "./styles/section-sobre.css";
+@import "./styles/section-portifolio.css";
 
 :root {
   --bg-primary: #111111;
@@ -26,6 +27,7 @@
 
 html {
   background-color: var(--bg-primary);
+  scroll-behavior: smooth;
 }
 
 body {

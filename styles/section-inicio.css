@@ -60,9 +60,11 @@
 
   font-family: Montserrat;
   font-size: 16px;
-  transition: transform 250ms ease;
-
+  color: var(--text-primary);
+  text-decoration: none;
+  
   cursor: pointer;
+  transition: transform 250ms ease;
 }
 
 .inicio-button-portifolio:hover {
