@@ -1,14 +1,11 @@
 .card-servicos {
-  position: absolute;
-  top: 700px;
-  left: 0;
-  right: 0;
+  position: relative;
+  z-index: 1;
+  margin: -180px auto;  /* ajuste conforme a altura do card */
 
   display: flex;
   gap: 24px;
   padding: 24px;
-
-  margin: 0 auto;
 
   width: calc(100% - 160px);   /* 80px de respiro de cada lado */
   max-width: 1760px;           /* 1920px - 160px */
