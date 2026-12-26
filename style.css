@@ -4,6 +4,7 @@
 @import "./styles/card-servicos.css";
 @import "./styles/section-sobre.css";
 @import "./styles/section-portifolio.css";
+@import "./styles/section-orcamento.css";
 
 :root {
   --bg-primary: #111111;

@@ -360,6 +360,162 @@
         </a>
       </div>
     </section>
+
+    <section id="orcamento">
+      <div class="container">
+        <div class="orcamento-left">
+          <div class="orcamento-titulos">
+            <h1 class="orcamento-titulo">
+              Vamos dar vida à sua história
+            </h1>
+
+            <p class="orcamento-legenda">
+              Preencha o briefing rápido abaixo para gerar sua mensagem de orçamento personalizada para o Whatsapp.
+            </p>
+          </div>
+
+          <div class="briefing">
+            <div class="briefing-titulos">
+              <p class="briefing-titulo">
+                BRIEFING DO PROJETO
+              </p>
+
+              <p class="briefing-aviso">
+                * Campos obrigatórios
+              </p>
+            </div>
+
+            <div class="briefing-contato">
+              <label for="nome" class="nome">
+                Seu Nome *
+                <input id="nome" type="text" required placeholder="Como podemos te chamar?">
+              </label>
+
+              <label for="whatsapp" class="whatsapp">
+                Whatsapp *
+                <input id="whatsapp" type="tel" required placeholder="(00) 00000-0000">
+              </label>
+            </div>
+
+            <div class="briefing-servico">
+              <label for="evento" class="evento">
+                Tipo de Evento *
+                <select name="evento" id="evento" required>
+                  <option value="" selected disabled hidden>Selecione um evento</option>
+                  <option value="casamento">Casamento</option>
+                  <option value="aniversario">Aniversário</option>
+                  <option value="formatura">Formatura</option>
+                  <option value="corporativo">Evento corporativo</option>
+                  <option value="evento-religioso">Evento religioso</option>
+                  <option value="culto">Culto / Congresso</option>
+                  <option value="show">Show / Apresentação musical</option>
+                  <option value="ensaio">Ensaio fotográfico</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </label>
+
+              <label for="servico" class="servico">
+                Tipo de Serviço *
+                <select name="servico" id="servico" required>
+                  <option value="" selected disabled hidden>Selecione um serviço</option>
+                  <option value="fotografia">Fotografia</option>
+                  <option value="filmagem">Filmagem</option>
+                  <option value="fotografia-filmagem">Fotografia & Filmagem</option>
+                  <option value="audiovisual">Produção audiovisual</option>
+                  <option value="reels">Vídeos para redes sociais (Reels)</option>
+                  <option value="cobertura-evento">Cobertura completa do evento</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="briefing-agendamento">
+              <label for="data" class="data">
+                Data do Evento
+                <input id="data" type="date">
+              </label>
+
+              <label for="hora" class="hora">
+                Horário
+                <input id="hora" type="time">
+              </label>
+            </div>
+
+            <label for="local" class="local">
+              Local / Cidade
+              <input id="local" type="text">
+            </label>
+
+            <label for="encontrado" class="encontrado">
+              Como nos conheceu?
+              <select name="encontrado" id="encontrado" required>
+                <option value="" selected disabled hidden>Selecione uma opção</option>
+                <option value="instagram">Instagram</option>
+                <option value="whatsapp">Whatsapp</option>
+                <option value="facebook">Facebook</option>
+                <option value="tiktok">TikTok</option>
+                <option value="google">Google / Pesquisa na internet</option>
+                <option value="amigo">Indicação de amigos ou familiares</option>
+                <option value="profissional">Indicação de outro profissional</option>
+                <option value="conhecia">Já conhecia o trabalho</option>
+                <option value="outro">Outro</option>
+              </select>
+            </label>
+
+            <label for="briefing-info" class="briefing-info">
+              Sobre o projeto:
+              <textarea id="briefing-info" placeholder="Conte mais detalhes sobre o evento, referências, local exato e o que você imagina..."></textarea>
+            </label>
+          </div>
+        </div>
+  
+        <span class="orcamento-line"></span>
+  
+        <div class="orcamento-right">
+          <div class="previa">
+            <h2 class="previa-titulo">PRÉVIA DA MENSAGEM (WHATSAPP)</h2>
+            <div class="previa-mensagem">
+              <p class="mensagem" id="mensagem"></p>
+            </div>
+            <div class="enviar">
+              <button type="button" class="enviar-button" id="enviar">
+                <span>GERAR E ENVIAR NO WHATSAPP</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/><path d="M20.7 3.3 9.34 14.66"/></svg>
+              </button>
+              <button type="button" class="copiar-button" id="copiar">Ou copie para a área de transferência</button>
+            </div>
+          </div>
+
+          <div class="faq">
+            <h2 class="faq-titulo">INFORMAÇÕES ÚTEIS & FAQ</h2>
+            <p class="faq-legenda">ALÉM DO FORMULÁRIO</p>
+            <div class="faq-cards">
+              <div class="faq-card">
+                <p>Horários / Retorno</p>
+                <h3>ATENDIMENTO</h3>
+                <p>Respostas em até 24h úteis</p>
+              </div>
+              <div class="faq-card">
+                <p>Contatos diretos</p>
+                <h3>OUTROS CANAIS</h3>
+                <p><a href="mailto:joaomarcosfilmss@gmail.com">joaomarcosfilmss@gmail.com</a><br>
+                <a href="https://www.instagram.com/joaomarcosfilmss/" target="_blank">@joaomarcosfilmss</a></p>
+              </div>
+              <div class="faq-card">
+                <p>Processo / Fluxo</p>
+                <h3>COMO FUNCIONA?</h3>
+                <p>1. Briefing enviado → 2. Proposta e orçamento → 3. Reunião de alinhamento → 4. Produção no dia</p>
+              </div>
+              <div class="faq-card">
+                <p>Região</p>
+                <h3>BASE</h3>
+                <p>Disponibilidade para viagens em todo SERGIPE.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>

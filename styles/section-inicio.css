@@ -1,3 +1,7 @@
+#inicio {
+  scroll-margin-top: 120px;
+}
+
 #inicio .container {
   display: flex;
   justify-content: space-between;
