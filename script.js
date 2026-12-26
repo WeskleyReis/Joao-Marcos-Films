@@ -83,3 +83,107 @@ campo('copiar').addEventListener('click', async e => {
 });
 
 atualizarPrevia();
+
+// Altera o Card-Serviços para carrossel em telas menores.
+
+const carrossel = document.querySelector('.card-servicos');
+const track = document.createElement('div');
+track.className = 'marquee-track';
+
+const grupo = document.createElement('div');
+grupo.className = 'marquee-group';
+grupo.append(...carrossel.children);
+
+// linha entre o último card e o primeiro da repetição
+const linha = document.createElement('div');
+linha.className = 'card-line linha-final';
+grupo.append(linha);
+
+const copia = grupo.cloneNode(true);
+copia.classList.add('copia');
+copia.setAttribute('aria-hidden', 'true');
+
+track.append(grupo, copia);
+carrossel.append(track);
+
+// Adiciona botão para passagem de imagens
+
+document.querySelectorAll('.sobre-cards, .foto').forEach(lista => {
+  const dots = document.createElement('div');
+  dots.className = 'dots';
+  const total = lista.children.length;
+
+  [...lista.children].forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.ariaLabel = `Ver item ${i + 1}`;
+    dot.onclick = () => lista.scrollTo({
+      left: (lista.scrollWidth - lista.clientWidth) * i / (total - 1),
+      behavior: 'smooth'
+    });
+    dots.append(dot);
+  });
+  lista.after(dots);
+
+  const marcar = () => {
+    const max = lista.scrollWidth - lista.clientWidth;
+    const atual = max ? Math.round(lista.scrollLeft / max * (total - 1)) : 0;
+    [...dots.children].forEach((d, i) => d.classList.toggle('ativo', i === atual));
+  };
+  lista.addEventListener('scroll', marcar);
+  marcar();
+});
+
+// Hamburguer para telas mobile
+
+const botaoMenu = document.querySelector('.menu-button');
+const menu = document.querySelector('.nav-sections');
+
+botaoMenu.addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto');
+  botaoMenu.setAttribute('aria-expanded', aberto);
+});
+
+menu.addEventListener('click', e => {
+  if (!e.target.closest('a')) return;
+  menu.classList.remove('aberto');
+  botaoMenu.setAttribute('aria-expanded', false);
+});
+
+// Scroll Reveal
+
+const semAnimacao = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (window.ScrollReveal && !semAnimacao) {
+  const sr = ScrollReveal({
+    distance: '40px',
+    duration: 900,
+    easing: 'ease-out',
+    origin: 'bottom',
+    viewFactor: 0.15,
+    reset: false        // anima só na primeira vez
+  });
+
+  // Início
+  sr.reveal('#inicio .container > img', { origin: 'left' });
+  sr.reveal('.inicio-slogan, .inicio-legenda', { origin: 'right', interval: 150 });
+  sr.reveal('.card-servicos');
+
+  // Sobre
+  sr.reveal('.sobre-titulo');
+  sr.reveal('.sobre-mim', { origin: 'left' });
+  sr.reveal('.sobre-imagens', { origin: 'right' });
+  sr.reveal('.sobre-cards');
+
+  // Serviços e portfólio
+  sr.reveal('.portifolio-titulos, .servicos-titulo');
+  sr.reveal('.servicos-card', { interval: 150 });
+  sr.reveal('.fotos, .portifolio-video', { interval: 200 });
+
+  // Orçamento
+  sr.reveal('.orcamento-titulos, .briefing', { origin: 'left' });
+  sr.reveal('.previa, .faq-card', { interval: 150 });
+
+  // Rodapé
+  sr.reveal('.footer-nav');
+}

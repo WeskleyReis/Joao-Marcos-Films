@@ -74,3 +74,83 @@
 .inicio-button-portifolio:hover {
   transform: scale(1.1);
 }
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  #inicio .container {
+    gap: 24px;
+  }
+
+  #inicio .container > img {
+    width: 45%;
+    height: auto;
+  }
+
+  .inicio-info {
+    flex: 1;
+    text-align: center;
+  }
+
+  .inicio-titulo {
+    font-size: 60px;
+  }
+
+  .inicio-subtitulo {
+    font-size: 24px;
+  }
+
+  .inicio-legenda {
+    font-size: 16px;
+  }
+}
+
+/* ----- Tela Tablet (1024px) -----*/
+
+@media (max-width: 1024px) {
+  #inicio .container {
+    flex-direction: row;
+    gap: 16px;
+  }
+
+  #inicio .container > img {
+    width: 45%;
+  }
+
+  .inicio-info {
+    gap: 12px;
+    padding-bottom: 60px;
+  }
+
+  .inicio-titulo {
+    font-size: 36px;
+  }
+
+  .inicio-subtitulo {
+    font-size: 14px;
+  }
+
+  .inicio-legenda {
+    font-size: 12px;
+  }
+}
+
+/* ----- Tela Mobile (600px) -----*/
+
+@media (max-width: 600px) {
+  #inicio .container {
+    flex-direction: column;
+  }
+
+  #inicio .container > img {
+    width: 100%;
+  }
+
+  .inicio-info {
+    padding-bottom: 80px;
+  }
+
+  .inicio-titulo {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+}

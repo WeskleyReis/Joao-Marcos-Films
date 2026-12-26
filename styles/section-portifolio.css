@@ -244,3 +244,145 @@ video {
 .portifolio-button:hover {
   transform: scale(1.1);
 }
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  .portifolio-titulo {
+    font-size: 44px;
+  }
+
+  .servicos-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .servicos-card {
+    padding: 16px;
+  }
+
+  .portifolio {
+    gap: 32px;
+  }
+
+  .section-fotos {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .foto {
+    gap: 16px;
+  }
+
+  .foto img {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+  }
+
+  .portifolio-video {
+    width: 30%;
+  }
+
+  .portifolio-video video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+  }
+}
+
+/* ----- Tela Tablet (1024px) -----*/
+
+@media (max-width: 1024px) {
+  .portifolio-titulos {
+    text-align: center;
+  }
+
+  .portifolio-titulo {
+    font-size: 32px;
+  }
+
+  .servicos-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .portifolio {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .section-fotos, .fotos {
+    flex: none;
+    min-width: 0;
+  }
+
+  .fotos-titulos {
+    text-align: center;
+  }
+
+  .portifolio .foto {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;    /* uma foto ao lado da outra */
+    grid-auto-columns: 100%;
+    gap: 24px;
+    padding: 12px 20%;
+
+    overflow-x: auto;
+    overflow-y: hidden;        /* trava o movimento vertical */
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .portifolio .foto img {
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    scroll-snap-align: center;
+    border-radius: 24px;
+  }
+
+  /* desliga o zoom do hover no tablet */
+  .portifolio .foto img:hover {
+    transform: none;
+  }
+
+  .portifolio-line {
+    display: none;
+  }
+
+  /* vídeo e títulos centralizados */
+  .portifolio-video {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .portifolio-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ----- Tela Mobile (600px) -----*/
+
+@media (max-width: 600px) {
+  .portifolio-titulo {
+    font-size: 28px;
+  }
+
+  .servicos-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .portifolio .foto {
+    padding: 12px 12%;
+  }
+
+  .portifolio-video video {
+    max-width: 100%;
+  }
+}

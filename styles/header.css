@@ -12,7 +12,7 @@ nav > :first-child {
   justify-self: start;  /* logo à esquerda */
 }
 
-nav > :last-child {
+.nav-orcamento {
   justify-self: end;    /* botão à direita */
 }
 
@@ -75,4 +75,73 @@ nav > :last-child {
 
 .nav-options:hover::after {
   transform: scaleX(1);
+}
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  nav {
+    padding: 16px 0;
+  }
+  .nav-sections, .nav-orcamento {
+    padding: 12px 20px;
+  }
+}
+
+/* ----- Tela Tablet / Mobile (1024px) -----*/
+
+.menu-button { display: none; }
+
+@media (max-width: 1024px) {
+  nav {
+    display: flex;
+    gap: 24px;
+    position: relative;
+  }
+
+  .nav-orcamento {
+    margin-left: auto;
+  }
+
+  .menu-button {
+    display: block;
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+  }
+
+  .nav-sections {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: var(--bg-elevated);
+    border-radius: 16px;
+
+    /* estado fechado */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px) scale(0.97);
+    transform-origin: top;
+    transition: opacity 250ms ease, transform 250ms ease, visibility 250ms;
+  }
+
+  .nav-sections.aberto {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .menu-button {
+    transition: transform 250ms ease;
+  }
+
+  .menu-button[aria-expanded="true"] {
+    transform: rotate(90deg);
+  }
 }

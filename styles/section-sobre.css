@@ -80,3 +80,132 @@
 .sobre-card-legenda {
   max-width: 411px;
 }
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  #sobre {
+    padding-top: 160px;
+    scroll-margin-top: -100px;
+  }
+
+  .sobre-titulo {
+    font-size: 44px;
+  }
+
+  .sobre-info {
+    gap: 48px;
+    align-items: center;
+  }
+
+  .sobre-mim {
+    flex: 1;
+    gap: 24px;
+  }
+  .sobre-imagens {
+    width: 40%;
+    height: auto;
+  }
+
+  .sobre-apresentacao {
+    font-size: 26px;
+  }
+
+  .sobre-paragrafo {
+    font-size: 18px;
+  }
+
+  .sobre-cards {
+    gap: 32px;
+  }
+
+  .sobre-card {
+    flex: 1;
+    gap: 16px;
+  }
+
+  .sobre-card-titulo {
+    font-size: 28px;
+  }
+
+  .sobre-card-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;     /* todas com o mesmo formato */
+    object-fit: cover;
+    margin-top: auto;        /* encosta a imagem no fim do card */
+    border-radius: 16px;
+  }
+}
+
+/* ----- Tela Tablet (1024px) -----*/
+
+@media (max-width: 1024px) {
+  #sobre {
+    padding-top: 100px;
+    scroll-margin-top: -40px;
+  }
+
+  .sobre-titulo {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .sobre-info {
+   gap: 24px;
+  }
+
+  .sobre-apresentacao {
+    font-size: 20px;
+  }
+
+  .sobre-paragrafo {
+    font-size: 14px;
+  }
+
+  #sobre .sobre-cards {
+    display: grid;
+    grid-auto-flow: column;    /* um card ao lado do outro */
+    grid-auto-columns: 100%;
+    justify-content: start;
+    gap: 16px;
+    padding: 0 20%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    cursor: grab;
+  }
+
+  #sobre .sobre-card {
+    min-width: 0;
+    scroll-snap-align: center;
+    user-select: none;
+  }
+
+  #sobre .sobre-card-img {
+    width: 100%;
+    -webkit-user-drag: none;
+  }
+}
+
+/* ----- Tela Mobile (600px) -----*/
+
+@media (max-width: 600px) {
+  .sobre-titulo {
+    font-size: 26px;
+  }
+
+  .sobre-info {
+    flex-direction: column;
+  }
+
+  .sobre-imagens {
+    width: 100%;
+  }
+  
+  #sobre .sobre-cards {
+    padding: 0 8%;
+  }
+}

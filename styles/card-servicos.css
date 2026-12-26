@@ -54,3 +54,101 @@
   font-size: 16px;
   text-align: center;
 }
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  .card-servicos {
+    position: relative;
+    top: auto;
+    z-index: 1;
+    width: calc(100% - 96px);
+    margin: -100px auto;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .card-servicos .card {
+    gap: 8px;
+  }
+
+  .card-servicos .card-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .card-servicos .card-titulo { 
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .card-servicos .card-subtitulo {
+    font-size: 13px;
+  }
+}
+
+/* ----- Tela Tablet (1024px) -----*/
+
+/* No desktop e notebook, o layout continua como antes */
+.marquee-track, .marquee-group {
+  display: contents;
+}
+
+.card-servicos .copia, .card-servicos .linha-final {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .card-servicos {
+    width: calc(100% - 32px);
+    margin: -60px auto;
+    padding: 16px 0;
+    overflow: hidden;
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 25s linear infinite;
+  }
+
+  .marquee-group {
+    display: flex;
+    gap: 16px;
+    padding-right: 16px;
+  }
+
+  .card-servicos .copia {
+    display: flex;
+  }
+
+  .card-servicos .linha-final {
+    display: block;
+  }
+
+  .card-servicos .card {
+    flex: 0 0 240px;
+  }
+  
+  .card-servicos:hover .marquee-track,
+  .card-servicos:active .marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ----- Tela Mobile (600px) -----*/
+
+@media (max-width: 600px) {
+  .card-servicos {
+    width: calc(100% - 24px);
+  }
+  .card-servicos .card {
+    flex-basis: 200px;
+  }
+}

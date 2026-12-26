@@ -46,3 +46,46 @@ main {
   margin: auto;
   padding: 0px 80px;
 }
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  .container {
+    padding: 0 48px;
+  }
+}
+
+/* ----- Tela Tablet (1024px) -----*/
+
+.dots {
+  display: none;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dots button {
+  width: 8px;
+  height: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: #999;
+  cursor: pointer;
+}
+
+.dots button.ativo {
+  width: 20px;
+}
+
+@media (max-width: 1024px) {
+  .dots {
+    display: flex;
+  }
+}
+
+/* ----- Tela Mobile (600px) -----*/
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 20px;
+  }
+}

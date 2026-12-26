@@ -69,3 +69,62 @@ footer .container {
 .marca {
   font: italic 16px "Playfair Display";
 }
+
+/* ----- Tela Notebook (1366px) -----*/
+
+@media (max-width: 1366px) {
+  .footer-nav {
+    padding: 0 48px; 
+  }
+
+  .footer-nav img {
+    height: 150px;
+  }
+}
+
+/* ----- Tela Tablet (1024px) -----*/
+
+@media (max-width: 1024px) {
+  footer .container {
+    gap: 48px;
+  }
+
+  .footer-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: 48px;
+    padding: 0;
+  }
+
+  .footer-nav img {
+    grid-column: 1 / -1;
+    height: 180px;
+  }
+
+  .footer-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer-navegacao, .footer-contato {
+    align-items: center;
+  }
+}
+
+/* ----- Tela Mobile (600px) -----*/
+
+@media (max-width: 600px) {
+  .footer-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-info {
+    text-align: center;
+  }
+
+  .copy {
+    flex-direction: column;
+  }
+}
