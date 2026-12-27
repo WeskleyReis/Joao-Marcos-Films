@@ -113,10 +113,10 @@ select option, select:valid {
   width: 100%;
   min-width: 0;            /* permite encolher no iPhone */
   min-height: 54px;        /* não achata quando está vazio */
-  padding-right: 12px;
+  padding-right: 24px;
   background-color: white;
   background-repeat: no-repeat;
-  background-position: right 12px center;
+  background-position: right 24px center;
   background-size: 20px;
 }
 
