@@ -99,25 +99,47 @@ select option, select:valid {
   background-size: 20px;
 }
 
-/* DATA e HORA: troca o ícone nativo */
-#data::-webkit-calendar-picker-indicator,
-#hora::-webkit-calendar-picker-indicator {
-  width: 20px;
-  height: 20px;
-  padding: 0;
-  cursor: pointer;
-
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
+/* DATA e HORA */
+.briefing-agendamento label {
+  flex: 1;
+  min-width: 0;
 }
 
-#data::-webkit-calendar-picker-indicator {
+#orcamento #data,
+#orcamento #hora {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-width: 0;            /* permite encolher no iPhone */
+  min-height: 54px;        /* não achata quando está vazio */
+  padding-right: 12px;
+  background-color: white;
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 20px;
+}
+
+#orcamento #data {
   background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 2v4'/><path d='M16 2v4'/><rect width='18' height='18' x='3' y='4' rx='2'/><path d='M3 10h18'/></svg>");
 }
 
-#hora::-webkit-calendar-picker-indicator {
+#orcamento #hora {
   background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='M12 6v6l4 2'/></svg>");
+}
+
+#data::-webkit-date-and-time-value,
+#hora::-webkit-date-and-time-value {
+  text-align: left;
+}
+
+/* ícone nativo invisível, mas ainda clicável */
+#data::-webkit-calendar-picker-indicator,
+#hora::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
 }
 
 .orcamento-line {
