@@ -35,6 +35,7 @@ html {
 
 body {
   height: 100vh;
+  overflow-x: clip;
 }
 
 main {
