@@ -327,8 +327,9 @@ video {
     grid-template-columns: none;
     grid-auto-flow: column;    /* uma foto ao lado da outra */
     grid-auto-columns: 100%;
-    gap: 24px;
-    padding: 12px 20%;
+    gap: 48px;
+    padding: 12px 27%;
+    margin-inline: -48px;
 
     overflow-x: auto;
     overflow-y: hidden;        /* trava o movimento vertical */
@@ -379,7 +380,12 @@ video {
   }
 
   .portifolio .foto {
-    padding: 12px 12%;
+    gap: 24px;
+    padding: 12px 20%;
+  }
+
+  .portifolio .foto img {
+    border-radius: 20px;
   }
 
   .portifolio-video video {

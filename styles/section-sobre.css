@@ -168,8 +168,9 @@
     grid-auto-flow: column;    /* um card ao lado do outro */
     grid-auto-columns: 100%;
     justify-content: start;
-    gap: 16px;
-    padding: 0 20%;
+    gap: 48px;
+    padding: 0 27%;
+    margin-inline: -48px;
 
     overflow-x: auto;
     overflow-y: hidden;
@@ -187,6 +188,7 @@
   #sobre .sobre-card-img {
     width: 100%;
     -webkit-user-drag: none;
+    border-radius: 24px;
   }
 }
 
@@ -206,6 +208,11 @@
   }
   
   #sobre .sobre-cards {
-    padding: 0 8%;
+    gap: 24px;
+    padding: 0 20%;
   }
+
+ #sobre .sobre-card-img {
+  border-radius: 20px;
+ }
 }
