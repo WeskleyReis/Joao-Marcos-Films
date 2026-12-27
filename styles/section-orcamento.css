@@ -301,7 +301,7 @@ select option, select:valid {
   }
 
   .briefing-agendamento {
-    gap: 12px;
+    flex-direction: column;
   }
 
   .briefing-agendamento label {
