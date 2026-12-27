@@ -104,6 +104,8 @@
     margin: -60px auto;
     padding: 16px 0;
     overflow: hidden;
+
+    --card: 240px;
   }
 
   .marquee-track {
@@ -134,6 +136,30 @@
   .card-servicos:active .marquee-track {
     animation-play-state: paused;
   }
+
+  .card-servicos .marquee-track {
+    display: flex;
+    width: calc(10 * var(--card) + 360px);  /* os 2 grupos */
+  }
+
+  .card-servicos .marquee-group {
+    display: flex;
+    flex: none;
+    gap: 16px;
+    padding-right: 16px;
+    width: calc(5 * var(--card) + 180px);   /* 5 cards + linhas + espaços */
+  }
+
+  .card-servicos .marquee-group .card {
+    flex: none;
+    width: var(--card);
+    min-width: 0;
+  }
+
+  .card-servicos .marquee-group .card-line {
+    flex: none;
+    width: 4px;
+  }
 }
 
 @keyframes marquee {
@@ -147,7 +173,9 @@
 @media (max-width: 600px) {
   .card-servicos {
     width: calc(100% - 24px);
+    --card: 200px;
   }
+
   .card-servicos .card {
     flex-basis: 200px;
   }
